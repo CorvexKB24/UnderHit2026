@@ -12,7 +12,7 @@
 }
 
 body {
-    background-image: url(img/fondos/snowdin.png);
+    background-image: url(img/fondos/waterfall.png);
     background-size: cover;
     padding: 10px;
 
@@ -27,7 +27,7 @@ body {
             flex-direction: column;
 
             #puntos {
-                background-image: url(img/fondos/snowdin_puntos.png);
+                background-image: url(img/fondos/waterfall_puntos.png);
                 background-size: cover;
                 border: 5px solid white;
                 display: flex;
@@ -118,6 +118,7 @@ body {
                             &:hover {
                                 border: 3px solid yellow;
                                 color: yellow;
+                                cursor: pointer;
                             }
                         }
 
@@ -130,6 +131,7 @@ body {
                             &:hover {
                                 border: 3px solid yellow;
                                 color: yellow;
+                                cursor: pointer;
                             }
                         }
 
@@ -148,6 +150,7 @@ body {
             &:hover:not(:disabled) {
                 color: yellow;
                 border: 3px solid yellow;
+                cursor: pointer;
             }
 
             &:disabled {
@@ -177,6 +180,7 @@ body {
             border: 3px solid yellow;
             color: yellow;
             border-bottom: 0;
+            cursor: pointer;
         }
 
         .tabcontents div {

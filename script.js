@@ -32,9 +32,19 @@ const botones = [
     { id: "#monticulos", puntos: 30, tipo: "suma", src: "img/puntos/monticulos.png" },
     { id: "#glyde", puntos: 100, tipo: "suma", src: "img/puntos/glyde.png" },
     { id: "#greater", puntos: 120, tipo: "suma", src: "img/puntos/greater.png" },
-    { id: "#papyrus", puntos: 200, tipo: "suma", src: "img/puntos/papyrus.png" }
+    { id: "#papyrus", puntos: 200, tipo: "suma", src: "img/puntos/papyrus.png" },
 
     // RONDA 3
+    { id: "#quiche", puntos: 40, tipo: "suma", src: "img/puntos/quiche.png" },
+    { id: "#aaron", puntos: 80, tipo: "suma", src: "img/puntos/aaron.png" },
+    { id: "#woshua", puntos: 60, tipo: "suma", src: "img/puntos/woshua.png" },
+    { id: "#undynePersecuciones", puntos: 100, tipo: "suma", src: "img/puntos/undyne_pers.png" },
+    { id: "#shyren", puntos: 80, tipo: "suma", src: "img/puntos/shyren.png" },
+    { id: "#piano", puntos: 50, tipo: "suma", src: "img/puntos/dogresidue.png" },
+    { id: "#madDummy", puntos: 200, tipo: "suma", src: "img/puntos/maddummy.png" },
+    { id: "#napstablook2", puntos: 30, tipo: "suma", src: "img/puntos/napstablook2.png" },
+    { id: "#crabApple", puntos: 40, tipo: "suma", src: "img/puntos/crabapple.png" },
+    { id: "#undyne", puntos: 300, tipo: "suma", src: "img/puntos/undyne.png" }
 
     // RONDA 4
 
